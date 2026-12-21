@@ -1,5 +1,13 @@
 # @docx-editor.dev/pro
 
+## 2.47.0
+
+### Patch Changes
+
+- d098393: Compaction keeps the original room when updates are missing. The server refuses upgrades, and `migrateCollaborationRoom` throws `remote-apply-failed` until those updates arrive.
+- 75f819e: Review cards for later pages wait for their text while a large document opens. The active card stays visible.
+- Updated dependencies: @docx-editor.dev/core@2.47.0, @docx-editor.dev/react@2.47.0, @docx-editor.dev/vue@2.47.0
+
 ## 2.46.0
 
 ### Minor Changes

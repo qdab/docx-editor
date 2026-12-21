@@ -1,5 +1,13 @@
 # @eigenpal/docx-js-editor
 
+## 2.47.0
+
+### Patch Changes
+
+- a6c5987: Context menu hooks reuse selection results across renders. The numbering dialog reads its initial value once during component setup.
+- 45373c6: React reuses the selected shape when a component renders again with the same editor state.
+- Updated dependencies: @docx-editor.dev/core@2.47.0, @docx-editor.dev/i18n@2.47.0
+
 ## 2.46.0
 
 ### Patch Changes
